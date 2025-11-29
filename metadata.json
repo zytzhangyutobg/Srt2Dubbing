@@ -1,0 +1,5 @@
+{
+  "name": "Gemini SRT Dubbing",
+  "description": "An AI-powered application that converts SRT subtitle files into spoken audio (MP3) using Google Gemini's Text-to-Speech capabilities, respecting timeline timestamps.",
+  "requestFramePermissions": []
+}
